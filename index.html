@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Büşra Sevindik | Yapay Zeka Mühendisi Adayı & Bilgisayar Mühendisliği</title>
+  <meta name="description" content="Büşra Sevindik - Yapay Zeka Mühendisliği, Bilgisayarlı Görü ve Veri Bilimi Portfolyosu" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Üst Menü (Navbar) -->
+  <header class="navbar">
+    <div class="container nav-inner">
+        <a href="#" class="brand">
+            <span class="brand-badge">BS</span>
+            <span>Büşra Sevindik</span>
+          </a>
+
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="#now" data-i18n="nav_now">Şu An</a>
+        <a href="#projects" data-i18n="nav_projects">Projeler</a>
+        <a href="#skills" data-i18n="nav_skills">Yetkinlikler</a>
+        <a href="#journey" data-i18n="nav_journey">Deneyim</a>
+        <a href="#goals" data-i18n="nav_goals">Hedefler</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" aria-label="Dili değiştir">
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary" data-i18n="nav_contact">İletişim</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero (Giriş) Bölümü -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">2027 Uzun Dönem Staj & Ar-Ge Fırsatlarına Açık</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero_greeting">Merhaba, ben</span>
+            <span class="gradient-text">Büşra Sevindik.</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_desc">
+            Backend, bilgisayarlı görü, makine öğrenmesi, derin öğrenme ve veri bilimi alanlarında uçtan uca çalışan sistemler geliştiren 4. sınıf Bilgisayar Mühendisliği öğrencisiyim. Gerçek dünya problemlerine analitik, ölçülebilir ve ölçeklenebilir yapay zeka çözümleri üretmeye odaklanıyorum.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_projects">Projeleri İncele</a>
+            <a href="https://github.com/busra3442" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/busrasevindik/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Sağ Profil Özeti Kartı -->
+        <aside class="profile-card" aria-label="Profil Özeti">
+          <div class="profile-card-header">
+            <div class="profile-identity">
+              <div class="avatar-wrap">
+                <img src="profil.jpg" alt="Büşra Sevindik" class="profile-avatar" />
+                <span class="avatar-status-dot"></span>
+              </div>
+              <div>
+                <h2 class="profile-card-name">Büşra Sevindik</h2>
+                <span class="mono-tag">Backend &amp; AI &amp; Computer Vision</span>
+              </div>
+            </div>
+            <span class="grad-badge" >Mezuniyet: Haziran 2027</span>
+          </div>
+
+          <div class="profile-stats">
+            <div class="stat-box">
+              <span class="stat-label" data-i18n="stat_dept_lbl">Bölüm</span>
+              <span class="stat-val" data-i18n="stat_dept_val">Bilgisayar Müh. (4. Sınıf)</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label" data-i18n="stat_gpa_lbl">Akademik Ortalama</span>
+              <span class="stat-val mono">3.25 / 4.00</span>
+            </div>
+          </div>
+
+          <div class="focus-list">
+            <p class="focus-heading" data-i18n="focus_title">Temel Odak Alanları</p>
+            <div class="focus-item">
+              <span class="focus-icon">01</span>
+              <div>
+                <strong data-i18n="focus_1_t">Bilgisayarlı Görü (Computer Vision)</strong>
+                <p data-i18n="focus_1_d">Gerçek zamanlı nesne tespiti, YOLO mimarileri ve görüntü analitiği</p>
+              </div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-icon">02</span>
+              <div>
+                <strong data-i18n="focus_2_t">Derin Öğrenme &amp; Veri Bilimi</strong>
+                <p data-i18n="focus_2_d">CNN, Vision Transformer karşılaştırmaları ve uçtan uca ML boru hatları</p>
+              </div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-icon">03</span>
+              <div>
+                <strong data-i18n="focus_3_t">Full-Stack &amp; Veritabanı Sistemleri</strong>
+                <p data-i18n="focus_3_d">FastAPI, Node.js, ASP.NET Core, Next.js ve ilişkisel veri modelleme</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-footer">
+            <span class="loc-dot"></span>
+            <span data-i18n="card_loc">Sivas &amp; Konya • İş Yeri Eğitimi: Şubat–Mayıs 2027</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Şu Anda Neler Yapıyorum?  -->
+    <section id="now" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="now_title">Şu Anda Neler Yapıyorum?</h2>
+          <p class="section-desc" data-i18n="now_sub">Güncel araştırma başlıklarım, üretim süreçlerim ve yakın dönem odağım.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide">
+            <div class="card-top">
+              <span class="tag tag-blue" data-i18n="now_1_tag">Lisans Bitirme Tezi</span>
+              <span class="mono-muted">Mayıs 2027</span>
+            </div>
+            <h3 data-i18n="now_1_t">Çevresel Bozulmalar Altında Nesne Tespiti Analizi</h3>
+            <p data-i18n="now_1_d">
+              Gerçek zamanlı nesne tespiti modellerinin sis, yağmur, düşük ışık, gürültü ve hareket bulanıklığı gibi çevresel bozulmalar altındaki hata dinamiklerini ve tahmin güvenilirliğini sistematik olarak araştırıyorum.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top">
+              <span class="tag tag-emerald" data-i18n="now_2_tag">Derin Öğrenme</span>
+              <span class="mono-muted">Bildiri Çalışması</span>
+            </div>
+            <h3 data-i18n="now_2_t">CNN &amp; Vision Transformer Kıyaslaması</h3>
+            <p data-i18n="now_2_d">
+              ResNet-50, EfficientNetV2-S ve Swin-Tiny mimarilerinin çok sınıflı görüntü sınıflandırma problemlerindeki doğruluk ve genelleme performanslarını karşılaştırıyorum.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-top">
+              <span class="tag tag-purple" data-i18n="now_3_tag">Kariyer Adımı</span>
+              <span class="mono-muted">Bildiri Çalışması</span>
+            </div>
+            <h3 data-i18n="now_3_t">15 Haftalık Uzun Dönem Sektör Stajı</h3>
+            <p data-i18n="now_3_d">
+              Konya Teknokent ve InnoPark ekosistemindeki yapay zeka ve yazılım Ar-Ge firmalarında tam zamanlı iş yeri eğitimi sürecime hazırlanıyorum.
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide">
+            <div class="card-top">
+              <span class="tag tag-amber" data-i18n="now_4_tag">Gönüllü Eğitim &amp; Üretim</span>
+              <span class="mono-muted">Aktif Üretim</span>
+            </div>
+            <h3 data-i18n="now_4_t">Claris FileMaker Pro &amp; Yapay Zeka Entegrasyonu Eğitimi</h3>
+            <p data-i18n="now_4_d">
+              Cabitaş Mühendislik bünyesinde gönüllü olarak düşük kodlu (low-code) kurumsal veritabanı mimarileri ve yapay zeka entegrasyonlarını anlatan kapsamlı bir video eğitim serisi hazırlıyorum.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Öne Çıkan Projeler -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title" data-i18n="proj_title">Öne Çıkan Projeler</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Proje Kategorileri">
+            <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tümü</button>
+            <button class="filter-btn" data-filter="ai" data-i18n="filter_ai">Yapay Zeka &amp; CV</button>
+            <button class="filter-btn" data-filter="algo" data-i18n="filter_algo">Algoritma &amp; Veri</button>
+            <button class="filter-btn" data-filter="web" data-i18n="filter_web">Full-Stack &amp; DB</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Teknik Yetkinlikler -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="skills_title">Teknik Yetkinlikler</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 data-i18n="sk_1">Yapay Zeka &amp; Bilgisayarlı Görü</h3>
+            <div class="chip-list">
+              <span class="chip">PyTorch</span>
+              <span class="chip">TensorFlow / Keras</span>
+              <span class="chip">Ultralytics YOLO (v8 / 11)</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">Scikit-learn</span>
+              <span class="chip">CNN &amp; Vision Transformers</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="sk_2">Veri Bilimi &amp; Analitik</h3>
+            <div class="chip-list">
+              <span class="chip">Python</span>
+              <span class="chip">Pandas</span>
+              <span class="chip">NumPy</span>
+              <span class="chip">Matplotlib</span>
+              <span class="chip">Seaborn</span>
+              <span class="chip">Özellik Mühendisliği</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="sk_3">Backend, Web &amp; Veritabanı</h3>
+            <div class="chip-list">
+              <span class="chip">Java</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">Node.js &amp; Express</span>
+              <span class="chip">Next.js &amp; React</span>
+              <span class="chip">C# / ASP.NET Core</span>
+              <span class="chip">RESTful API &amp; JWT</span>
+              <span class="chip">SQL (PostgreSQL, MySQL, SQLite)</span>
+              <span class="chip">Claris FileMaker Pro</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="sk_4">Geliştirme &amp; Araştırma Araçları</h3>
+            <div class="chip-list">
+              <span class="chip">Git &amp; GitHub</span>
+              <span class="chip">Google Colab</span>
+              <span class="chip">VS Code, PyCharm &amp; IntelliJ IDEA</span>
+              <span class="chip">Teknik Dokümantasyon</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Deneyim & Başarılar Zaman Çizelgesi -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="journey_title">Deneyim &amp; Kilometre Taşları</h2>
+        </div>
+
+        <div class="timeline">
+         
+          <div class="tl-item">
+            <div class="tl-marker"></div>
+            <div class="tl-content">
+              <div class="tl-head">
+                <h3 data-i18n="tl_2_t">Yazılım Geliştirme Stajyeri — Cabitaş Mühendislik</h3>
+                <span class="mono-muted">Ağustos – Eylül 2026</span>
+              </div>
+              <p data-i18n="tl_2_d">Claris FileMaker Pro kullanarak kurumsal iş akışlarını dijitalleştiren Teklif Yönetim Sistemi ve ilişkisel veritabanı uygulamaları geliştirdim.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-marker"></div>
+            <div class="tl-content">
+              <div class="tl-head">
+                <h3 data-i18n="tl_3_t">Veri Bilimi &amp; Makine Öğrenmesi Bootcamp — HSD Türkiye &amp; TYZA</h3>
+                <span class="mono-muted">Ağustos 2026</span>
+              </div>
+              <p data-i18n="tl_3_d">3 haftalık yoğun programı başarıyla tamamlayarak uçtan uca konut fiyat tahmin modeli geliştirdim ve teknik analizini Medium'da yayınladım.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-marker"></div>
+            <div class="tl-content">
+              <div class="tl-head">
+                <h3 data-i18n="tl_4_t">Ar-Ge &amp; Yazılım Geliştirme Stajyeri — Dijimo Teknoloji A.Ş.</h3>
+                <span class="mono-muted">Temmuz – Ağustos 2026</span>
+              </div>
+              <p data-i18n="tl_4_d">Python, OpenCV ve YOLOv8 kullanarak perakende alanları için gerçek zamanlı müşteri giriş-çıkış sayımı ve yoğunluk analizi prototipi tasarladım.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-marker tl-highlight"></div>
+            <div class="tl-content">
+              <div class="tl-head">
+                <h3 data-i18n="tl_5_t">1.'lik Ödülü — TUA Astro-Hackathon (Takım Kaptanı: STARDEVS)</h3>
+                <span class="mono-muted">Mart 2026</span>
+              </div>
+              <p data-i18n="tl_5_d">17 takım arasından birinci olarak otonom ay keşif aracı (rover) için topografik veri tabanlı A* ve Hybrid A* rota optimizasyon sistemi geliştirdik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Hedefler & İletişim -->
+    <section id="goals" class="section">
+      <div class="container">
+        <div class="goals-box">
+          <div class="goals-text">
+            <h2 class="section-title" data-i18n="goals_title">Gelecek Hedeflerim</h2>
+            <p data-i18n="goals_p1">
+                2027 bahar döneminde gerçekleştireceğim uzun dönem sektör stajıyla bilgisayarlı görü ve makine öğrenmesi modellerini gerçek üretim ortamlarında ölçeklendirme, backend ve full-stack mimarilerle uçtan uca çalışan sistemlere dönüştürme deneyimi kazanmayı hedefliyorum.
+              </p>
+            <p data-i18n="goals_p2">
+              Mezuniyetimin ardından Bilgisayar Mühendisliği veya Yapay Zeka alanında tezli yüksek lisans yaparak akademik araştırma derinliğimi endüstriyel Ar-Ge projeleriyle birleştirmek istiyorum.
+            </p>
+          </div>
+
+          <div id="contact" class="contact-card">
+            <h3 data-i18n="contact_title">Birlikte Üretelim</h3>
+            <p data-i18n="contact_desc">Staj fırsatları, Ar-Ge projeleri veya teknik paylaşımlar için bana doğrudan ulaşabilirsiniz.</p>
+
+            <button id="copyEmailBtn" class="email-copy-btn" data-email="busrasevindik182@gmail.com">
+              <span class="mono">busrasevindik182@gmail.com</span>
+              <span id="copyBadge" class="copy-badge" data-i18n="copy_text">Kopyala</span>
+            </button>
+
+            <div class="social-row">
+              <a href="https://github.com/busra3442" target="_blank" rel="noopener noreferrer" class="social-link">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/busrasevindik/" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn ↗</a>
+              <a href="https://medium.com/@busrasevindik182" target="_blank" rel="noopener noreferrer" class="social-link">Medium ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-quote-card">
+        <span class="quote-mark">“</span>
+        <p class="quote-text">
+            Türk mühendislerinin alınlarında Cumhuriyet'in istikbalini aydınlatan ışık parıldar.
+        </p>
+        <span class="quote-author">— Mustafa Kemal Atatürk</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Proje Detay Modalı -->
+  <div id="projectModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span id="modalCategory" class="tag tag-blue">AI</span>
+        <button id="closeModalBtn" class="modal-close" aria-label="Kapat">✕</button>
+      </div>
+      <h3 id="modalTitle" class="modal-title">Proje Başlığı</h3>
+      <p id="modalSummary" class="modal-summary"></p>
+
+      <div class="modal-sections">
+        <div class="modal-block">
+          <h4 data-i18n="m_problem">Problem &amp; Amaç</h4>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal-block">
+          <h4 data-i18n="m_arch">Mimari &amp; Yaklaşım</h4>
+          <p id="modalArch"></p>
+        </div>
+        <div class="modal-block">
+          <h4 data-i18n="m_outcome">Çıktılar &amp; Kazanımlar</h4>
+          <p id="modalOutcome"></p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div id="modalTags" class="chip-list"></div>
+        <a id="modalGithub" href="https://github.com/busra3442" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+          <span data-i18n="m_repo">GitHub Deposu ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
