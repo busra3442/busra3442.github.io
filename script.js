@@ -117,7 +117,7 @@ const PROJECTS = [
         category: "web",
         badgeTr: "Full-Stack & Kurumsal Otomasyon",
         badgeEn: "Full-Stack & Enterprise Automation",
-        date: "2026",
+        date: "2025",
         titleTr: "Otel Rezervasyon ve Yönetim Sistemi",
         titleEn: "Hotel Reservation & Management System",
         summaryTr: "ASP.NET Core 8.0 MVC ve Entity Framework Core kullanılarak geliştirilen; oda kapasite takibi, müşteri kayıtları, rezervasyon yaşam döngüsü ve faturalandırmayı yöneten uçtan uca otomasyon uygulaması.",
