@@ -39,7 +39,7 @@ const PROJECTS = [
     outcomeTr: "Yüksek performanslı önbellekleme, temiz tasarım desenleri ve konteyner tabanlı dağıtım yapısıyla uçtan uca geliştirilerek GitHub üzerinde yayınlandı.",
     outcomeEn: "Published on GitHub featuring low-latency caching, clean design patterns, and containerized full-stack deployment.",
     tags: ["FastAPI", "PostgreSQL", "Redis", "Next.js", "TypeScript", "Docker"],
-    github: "https://github.com/busra3442/Smart-Exam-Academic-Performance-Analytics-Platform"
+    github: "https://github.com/busra3442/smart-postgraduation-exam-and-review-platform"
   },
   {
     id: "app-tracker",
@@ -206,8 +206,8 @@ const I18N = {
     now_3_t: "Öğrenci Terki & Akademik Başarı Tahmini",
     now_3_d: "UCI veri setindeki 4.424 öğrencinin 36 akademik ve sosyo-ekonomik özniteliğini kullanarak sınıf dengesizliği altında erken risk tespiti üzerine bildiri çalışması yürütüyorum.",
     now_4_tag: "Yazılım & Portfolyo",
-    now_4_t: "Uçtan Uca Yapay Zeka & Full-Stack Sistem Geliştirme",
-    now_4_d: "Bilgisayarlı görü ve veri bilimi modellerini FastAPI, Next.js ve ilişkisel veritabanı mimarileriyle entegre ederek üretim ortamına hazır web uygulamaları ve açık kaynak araçlar geliştiriyorum.",
+    now_4_t: "Full-Stack Web & Backend Sistem Geliştirme",
+    now_4_d: "FastAPI, Node.js, ASP.NET Core ve Next.js kullanarak ölçeklenebilir RESTful API'ler, rol tabanlı yetkilendirme sistemleri ve ilişkisel veritabanı mimarilerine sahip uçtan uca web uygulamaları geliştiriyorum.",
     proj_title: "Öne Çıkan Projeler",
     filter_all: "Tümü",
     filter_ai: "Yapay Zeka & CV",
@@ -279,8 +279,8 @@ const I18N = {
     now_3_t: "Student Dropout & Academic Success Prediction",
     now_3_d: "Authoring a conference paper on early at-risk student detection under class imbalance using 4,424 student records and 36 academic/socio-economic features from the UCI repository.",
     now_4_tag: "Software & Engineering",
-    now_4_t: "End-to-End AI & Full-Stack System Development",
-    now_4_d: "Integrating computer vision and data science models with FastAPI, Next.js, and relational database architectures to build production-ready web applications and open-source tools.",
+    now_4_t: "Full-Stack Web & Backend System Development",
+    now_4_d: "Building end-to-end web applications with scalable RESTful APIs, role-based access control, and relational database architectures using FastAPI, Node.js, ASP.NET Core, and Next.js.",
     proj_title: "Selected Projects",
     filter_all: "All",
     filter_ai: "AI & Vision",
